@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalogue</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(rgb(0, 0, 80), rgb(0, 0, 25));
+    color: white;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+h1 {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 10px 20px;
+}
+
+/* BOUTONS */
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+/* LIGNE 1 */
+.row1 .card {
+    background: rgba(255,255,255,0.06);
+    border-radius: 8px;
+    height: 55px;
+    font-size: 13px;
+}
+
+.row1 .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 200, 255, 0.25);
+}
+
+/* LIGNE 2 */
+.row2 .card {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    border-radius: 8px;
+    height: 55px;
+    font-size: 18px;
+}
+
+.row2 .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 200, 255, 0.25);
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 12px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 Mon catalogue</h1>
+
+<div class="row row1">
+    <a class="card" href="logo.png" target="_blank"><h3>Mon avatar</h3></a>
+    <a class="card" href="https://geometrylitepc.io/"><h3>géométrie dash</h3></a>
+    <a class="card" href="https://gd.games/games/2f3f3ecb-9330-4123-ace8-19dd9868554f"><h3>mon jeu gdevelop</h3></a>
+    <a class="card" href="https://www.youtube.com/@jojo-u8e1u"><h3>Ma chaine youtube</h3></a>
+    <a class="card" href="page2.html"><h3>ce que je sais faire en HTML</h3></a>
+</div>
+
+<p>voici toutes mes chaines youtube préférées:</p>
+
+<div class="row row2">
+    <a class="card" href="https://www.youtube.com/@ParlonsCyber"><h3>👨‍💻</h3></a>
+    <a class="card" href="https://www.youtube.com/@AnttonRacca"><h3>💀</h3></a>
+    <a class="card" href="https://www.youtube.com/@UnchainedOff"><h3>🎮</h3></a>
+    <a class="card" href="https://www.youtube.com/@XenoksDev"><h3>⌨️</h3></a>
+    <a class="card" href="https://www.youtube.com/@aurelienmontero"><h3>🎛️</h3></a>
+</div>
+
+</body>
+</html>
